@@ -1,0 +1,26 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lottery-backtest"
+version = "0.1.0"
+description = "双色球/大乐透历史数据统计分析与策略回测工具 (SSQ & DLT lottery analysis and backtesting)"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "alf1ei"}]
+requires-python = ">=3.10"
+dependencies = ["numpy", "pandas", "scipy", "matplotlib", "requests"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+lottery-backtest = "lottery_backtest.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
